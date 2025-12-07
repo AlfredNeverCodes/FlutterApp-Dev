@@ -1,9 +1,6 @@
-# Garbanzo Mobile App Login UI
+# Mobile App Login UI
 ## Login page
-![Login page](/assets/screenshots/login.png "Login page.")
-## Signup page
-![Signup page](/assets/screenshots/signup.png "Signup page.")
-## Reset password page
-![Reset password page](/assets/screenshots/reset_password.png "Reset password page.")
-## Password reset success page
-![Password reset success page](/assets/screenshots/password_reset_success.png "Password reset success page.")
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b14f826d-2e54-4437-896b-d4688699e906" />
+
+## Registrationpage
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/2fe06dba-2ff3-4c29-b896-7d38db26dab7" />
